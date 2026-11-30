@@ -3,8 +3,8 @@
   "color": "red",
   "green": 1,
   "label": "freshness",
-  "message": "263 stale",
+  "message": "268 stale",
   "metric": "commits",
-  "red": 263,
-  "yellow": 30
+  "red": 268,
+  "yellow": 25
 }
